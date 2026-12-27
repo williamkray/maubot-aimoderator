@@ -1,3 +1,5 @@
+> **This project has moved.** Its home is now <https://git.mssj.me/jobmachine/maubot-aimoderator>. This GitHub repository is a mirror of that one; please go there for the latest code and releases.
+
 ## AI Powered Moderation
 
 this plugin offers experimental support to allow LLM-backed moderation support. this is an incredibly sensitive topic,
